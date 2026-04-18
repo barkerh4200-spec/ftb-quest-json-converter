@@ -1,0 +1,6 @@
+{
+  "name": "FTB Quest Converter",
+  "description": "Upload FTB Quests .zip files to convert SNBT quest trees into a single, structured JSON file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
